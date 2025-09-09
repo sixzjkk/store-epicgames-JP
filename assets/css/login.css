@@ -1,0 +1,171 @@
+body {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background-color: #121212;
+  margin: 0;
+}
+
+.container-login {
+  display: flex;
+  width: 600px;
+  background-color: #202020;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  margin: 40px 0;
+  border-radius: 5px;
+}
+
+.info-login {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+}
+
+.logo-login {
+  width: 70px;
+  margin-top: 70px;
+  margin-bottom: 50px;
+}
+
+.titulo-login {
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.46px;
+  margin: 40px 0;
+}
+
+.input-login, .seletor {
+  width: 440px;
+  height: 60px;
+  margin-bottom: 40px;
+  background-color: #202020;
+  border: none;
+  border-radius: 5px;
+  padding-left: 2px;
+  outline: none;
+  font-size: 14px;
+  font-family: Inter, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.input-login {
+  color: #FFFFFF;
+  padding-left: 20px;
+  border: 1.5px solid #686868;
+}
+
+.input-login::placeholder, .seletor {
+  color: #C1C1C1;
+}
+
+.seletor-login {
+  width: 460px;
+  height: 60px;
+  background-color: #202020;
+  color: #C1C1C1;
+  border: 1.5px solid #686868;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  font-family: Inter, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.button-login {
+  width: 465px;
+  height: 63px;
+  background-color: #0074E4;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin: 40px 0 20px 0;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.button-login:hover {
+  transition: 0.5s;
+  background-color: #298AE8;
+}
+
+.politica-login {
+  color: #C1C1C1;
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.36px;
+  margin-bottom: 0;
+}
+
+.privacidade-login {
+  color: #FFFFFF;
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration-line: underline;
+  margin: 5px 0 130px 0;
+}
+
+@media screen and (max-width: 768px) {
+  .container-login {
+    background-color: #121212;
+    margin: 0;
+  }
+  
+  .logo-login {
+    width: 50px;
+    margin-top: 20%;
+    margin-bottom: 30px;
+  }
+  .titulo-login {
+    font-size: 16px;
+    margin: 30px 0;
+  }
+  .input-login {
+    width: 85%;
+    height: 50px;
+    margin-bottom: 30px;
+    background-color: #121212;
+  }
+
+   .seletor {
+     width: 95%;
+     height: 50px;
+     background-color: #121212;
+   }
+
+  .seletor-login {
+    width: 92%;
+    height: 53px;
+    background-color: #121212;
+  }
+
+  .button-login {
+    width: 90%;
+    height: 53px;
+    font-size: 14px;
+  }
+
+  .politica-login, .privacidade-login {
+    font-size: 13px;
+  }
+
+  .privacidade-login {
+    margin-bottom: 20%;
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Entrar na sua conta Epic Games | Epic Games</title>
+  <link rel="shortcut icon" href="../img/epic-icon.ico">
+  <link rel="stylesheet" href="../assets/css/login.css" type="text/css">
+</head>
+
+<body>
+
+  <div class="container-login">
+    <div class="info-login">
+      <img class="logo-login" src="../assets/images/logo-cabecalho.png" alt="Epic Games">"
+      <p class="titulo-login">Entrar ou cadastrar-se</p>
+      <input type="text" class="input-login" placeholder="Nome de Usuário">
+      <input type="password" class="input-login" placeholder="Senha">
+      <div class="seletor-login">
+        <select class="seletor">
+          <option value="" disabled selected hidden>Preferências</option>
+          <option value="">Ação e Aventura</option>
+          <option value="">RPG</option>
+          <option value="">Sobrevivência</option>
+          <option value="">Simulação</option>
+          <option value="">Luta</option>
+        </select>
+      </div>
+      <button class="button-login">CADASTRAR-SE</button>
+      <p class="politica-login">Ao entrar ou se cadastrar você concorda com nossa</p>
+      <p class="privacidade-login">Política de Privacidade</p>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

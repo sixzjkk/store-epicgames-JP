@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Epic Games Store | Baixe e jogue jogos para PC, mods, DLCs e muito mais </title>
+  <link rel="shortcut icon" href="img/epic-icon.ico">
+  <link rel="stylesheet" href="assets/css/style.css" type="text/css">
+</head>
+
+<body onload="init(setup)">
+  <nav class="cabecalho-container">
+    <nav class="cabecalho-esquerda">
+      <nav class="logo-button-cabecalho">
+        <img class="logo-cabecalho" src="assets/images/logo-cabecalho.png" alt="Logo Epic Games">
+        <div class="cabecalho-linha"></div>
+      </nav>
+      <nav class="cabecalho-buttons-container">
+        <a class="store-link" onclick="setup()"><img class="logo-store" src="assets/images/store.svg"
+            alt="Escrita Store"></a>
+        <button class="cabecalho-buttons">Distribuição</button>
+        <button class="cabecalho-buttons">Suporte</button>
+        <button class="cabecalho-buttons">Unreal Engine</button>
+      </nav>
+    </nav>
+    <nav class="cabecalho-direita">
+      <img class="lista-desejo-link" src="assets/images/lista-desejo.png" onclick="mostrarListaDeDesejos()">
+      <img class="carrinho-cabecalho" src="assets/images/carrinho.png" alt="Icon de carrinho"
+        onclick="mostrarCarrinho()">
+      <a href="secoes/login.html">
+        <div class="personagem-container"><img class="personagem-perfil" src="assets/images/personagem-cabecalho.png"
+            alt="Icon de perfil do usuario"></div>
+      </a>
+      <p id="nome-usuario"></p>
+      <div class="button-download"><a class="download-link"
+          href="https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi">Download</a>
+      </div>
+    </nav>
+  </nav>
+  
+  <div id="containerProdutos"></div>
+
+  <div class="rodape-container">
+    <div class="rodape-redes-sociais">
+      <img class="redes-sociais" src="assets/images/redes-sociais.png" alt="Redes Sociais">
+      <a href="https://store-epicgames.sixzjkk.repl.co/"><img class="ir-para-o-topo" src="assets/images/subir.png"
+          alt="Botão para ir para o topo do site"></a>
+    </div>
+    <div class="rodape-container-recursos">
+      <div class="rodape-informacoes1">
+        <p class="titulo-recursos"><strong>Recursos</strong></p>
+        <p class="texto-rodape">Apoie-um-Criador</p>
+        <p class="texto-rodape">Distribuir na Epic Games</p>
+        <p class="texto-rodape">Carreiras</p>
+        <p class="texto-rodape">Empresa</p>
+      </div>
+      <div class="rodape-informacoes2">
+        <p class="texto-rodape">Política de Fanart</p>
+        <p class="texto-rodape">UX Research</p>
+        <p class="texto-rodape">EULA da Loja</p>
+      </div>
+      <div class="rodape-informacoes3">
+        <p class="texto-rodape">Serviços On-line</p>
+        <p class="texto-rodape">Regras da Comunidade</p>
+        <p class="texto-rodape">Epic Newsroom</p>
+      </div>
+    </div>
+    <div class="rodape-container-epic">
+      <div class="rodape-informacoes1">
+        <p class="titulo-epic"><strong>Feito pela Epic Games</strong></p>
+        <p class="texto-rodape">Battle Breakers</p>
+        <p class="texto-rodape"><a href="https://www.youtube.com/watch?v=pOpJ124j0gQ"> Fortnite</a></p>
+        <p class="texto-rodape">Infinity Blade</p>
+      </div>
+      <div class="rodape-informacoes2">
+        <p class="texto-rodape">Robo Recall</p>
+        <p class="texto-rodape">Shadow Complex</p>
+        <p class="texto-rodape">Unreal Tournament</p>
+      </div>
+    </div>
+
+    <div class="rodape-linha"></div>
+
+    <div class="rodape-container-texto">
+      <p class="rodape-texto-longo">© 2023, Epic Games, Inc. Todos os direitos reservados. Epic, Epic Games, o logotipo
+        da Epic Games, Fortnite, o logotipo do Fortnite, Unreal, Unreal Engine, o logotipo do Unreal Engine, Unreal
+        Tournament e o logotipo do Unreal Tournament são marcas comerciais ou registradas da Epic Games, Inc. nos
+        Estados Unidos da América e em outros lugares. Outras marcas e nomes de produtos são marcas registradas de seus
+        respectivos donos.</p>
+    </div>
+
+    <div class="rodape-informacoes-final">
+      <div class="rodape-final">
+        <p class="rodape-final-texto">Termos de Serviço</p>
+        <p class="rodape-final-texto">Política de Privacidade</p>
+        <p class="rodape-final-texto">Política de Reembolso da Loja</p>
+      </div>
+      <div class="rodape-logos-final">
+        <img class="logos-rodape" src="assets/images/logo-rodape.png" alt="Logo da Epic Games">
+        <img class="logos-rodape" src="assets/images/logo-unreal.png" alt="Logo da Unreal Engine">
+      </div>
+    </div>
+
+  </div>
+
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

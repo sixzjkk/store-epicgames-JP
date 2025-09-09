@@ -1,0 +1,9 @@
+{
+  "usuario":
+  {
+   "nome":"", 
+   "senha": "",
+   "categoriasPref": "",
+   "jogosComprados": []
+  }
+}

@@ -1,0 +1,1231 @@
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #121212;
+  margin: 0;
+}
+
+
+/* cabeçalho */
+.cabecalho-container {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #18181C;
+  color: white;
+}
+
+.cabecalho-esquerda, .logo-button-cabecalho, .cabecalho-buttons-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-cabecalho {
+  width: 32px;
+  height: 32px;
+  margin: 8px;
+  margin-left: 22px;
+  cursor: pointer;
+}
+
+.logo-store {
+  width: 54px;
+  height: 32px;
+  margin: 8px;
+}
+
+.store-link {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cabecalho-linha {
+  height: 32px;
+  width: 2px;
+  margin: 10px;
+  background-color: #303034;
+}
+
+.cabecalho-buttons {
+  font-family: Inter, sans-serif;
+  background-color: #18181C;
+  color: #AAAAAE;
+  border: 0;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+.cabecalho-buttons:hover {
+  color: #E6E6EA;
+  height: auto;
+  margin: 6px;
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #333333;
+  transition: 0.07s;
+}
+
+.cabecalho-direita {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.personagem-perfil:hover {
+  filter: brightness(100);
+  transition: 0.07s;
+}
+
+.personagem-container {
+  width: 32px;
+  height: 32px;
+  border-radius: 32px;
+  background-color: #303034;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.button-download {
+  background-color: #26BBFF;
+  width: 93px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30px;
+  margin-left: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button-download:hover {
+  background-color: #61CDFF;
+  transition: 1s;
+}
+
+.download-link {
+  text-decoration: none;
+  color: #101014;
+  font-family: Inter, sans-serif;
+  letter-spacing: 0.32px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.carrinho-cabecalho {
+  height: 22px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+
+/* pesquisa */
+.lupa-pesquisar {
+  height: 12.75px;
+  width: 13.75px;
+  cursor: pointer;
+  margin: 15px;
+}
+
+.container-botoes-filtragem {
+  display: flex;  
+}
+
+.pesquisar-container {
+  display: flex;
+  align-items: center;
+  background-color: #202020;
+  height: 40px;
+  width: 230px;
+  border-radius: 27.5px;
+}
+
+.pesquisar-input {
+  background: none;
+  border: none;
+  color: #AAAAAE;
+  font-size: 13.62px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  outline: none;
+}
+
+.container-pesquisar-filtragem {
+  display: flex;
+  align-items: center;
+  margin: 0 10%;
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+.lista-desejo-link {
+  width: 32px;
+  margin-right: 7px;
+  cursor: pointer;
+}
+
+.botao-responsivo-filtrar-genero {
+  display: flex;
+}
+
+.botao-filtrar-genero {
+  background-color: transparent;
+  color: #AAAAAE;
+  border: none;
+  padding: 0;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  font-family: Inter, sans-serif;
+  cursor: pointer;
+  margin-left: 30px;
+  transition: 0.5s;
+}
+
+.container-botao-filtrar {
+  display: flex;
+  align-items: center;
+}
+
+.botao-filtrar-genero:hover {
+  color: #F5F5F5;
+  transition: 0.5s;
+}
+
+
+/* produtos */
+.container-produto-cabecalho {
+  margin: 0 10%;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.genero-produto-texto {
+  display: flex;
+  align-items: center;
+  color: #F5F5F5;
+  margin: 20px 0;
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 29px;
+  letter-spacing: 0.02em;
+  text-align: left;
+  cursor: pointer;
+}
+
+.botao-passar-para-esquerda, .botao-passar-para-direita {
+  background-color: #202020;
+  color: #F5F5F5;
+  border: none;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: bold;
+  width: 35px;
+  height: 35px;
+  margin: 5px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.container-botoes-passar{
+  display: flex;
+  align-items: center;
+}
+
+.botao-passar-para-esquerda:hover, .botao-passar-para-direita:hover {
+  background-color: #333333;
+  transition: 0.5s;
+}
+
+.imagem-container, .imagem-container-carrinho {
+  background-color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  width: fit-content;
+  border-radius: 4px;
+}
+
+.imagem-produto {
+  width: 100%;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.imagem-produto:hover {
+  opacity: 70%;
+  transition: 0.5s;
+}
+
+.titulo-produto {
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #f5f5f5;
+  margin: 0;
+}
+
+.seta-descer-responsivo {
+  display: none;
+}
+
+.preco-produto {
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+  width: fit-content;
+  color: #f5f5f5;
+  font-weight: 500;
+}
+
+.tipo-produto {
+  font-family: Inter, sans-serif;
+  font-size: 14.5px;
+  color: #979596;
+  width: fit-content;
+}
+
+#containerProdutos {
+  overflow-x: hidden;
+}
+
+.produto-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 19.2%;
+  margin-right: 1%;
+  cursor: pointer;
+}
+
+.carrossel-jogos {
+  display: flex;
+  align-items: flex-start;
+  margin: 0 5% 0 5%;
+  width: 40%;
+  overflow-x: hidden;
+}
+
+.carrossel-container {
+  display: flex;
+  width: 200%;
+  transition: transform 0.6s ease;
+}
+
+.container-produtos-pesquisados {
+  display: flex;
+  margin: 0 10%;
+  align-items: flex-start;
+  margin-top: 30px;
+}
+
+/* jogos individuais */
+.container-produto-individual {
+  display: flex;
+  width: 80%;
+  margin: 3% 10% 0 10%;
+  justify-content: space-between;
+}
+
+.container-esquerda-individual {
+  display: flex;
+  flex-direction: column;
+  max-width: 60%;
+}
+
+.titulo-produto-individual {
+  font-weight: 500;
+  font-family: Inter, sans-serif;
+  display: flex;
+  color: #F5F5F5;
+  font-size: 48px;
+  margin: 0;
+  margin-bottom: 50px;
+}
+
+.imagem-carrossel-jogo-individual {
+  border-radius: 3px;
+}
+
+.descricao-individual {
+  color: #9E9E9E;
+  font-weight: 500;
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+}
+
+.container-genero-individual {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #333333;
+}
+
+.genero-individual {
+  margin: 0;
+  color: #9E9E9E;
+  font-size: 20px;
+  font-family: Inter, sans-serif;
+  font-weight: 500;
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.genero-texto-individual {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 22px;
+  font-family: Inter, sans-serif;
+  font-weight: 500;
+  margin-left: 15px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.container-direita-individual {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+}
+
+.imagem-produto-individual {
+  width: 320px;
+  margin-bottom: 20px;
+}
+
+.container-faixa-etaria-individual {
+  display: flex;
+  width: 158px;
+  align-items: center;
+  border: 2px solid #333333;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.imagem-faixa-etaria {
+  width: 46px;
+  height: 46px;
+  margin: 15px;
+}
+
+.faixa-etaria-individual {
+  font-family: Inter, sans-serif;
+  color: #F5F5F5;
+  font-weight: bold;
+}
+
+.container-tipo-produto-individual, .container-tipo-produto-carrinho, .container-tipo-produto-lista-desejo {
+  display: flex;
+  background-color: #333333;
+  width: fit-content;
+  border-radius: 3px;
+}
+
+.tipo-produto-individual, .tipo-produto-carrinho, .tipo-produto-lista-desejo {
+  display: flex;
+  margin: 4px 7px;
+  font-size: 12px;
+  font-family: Inter, sans-serif;
+  color: #F4F4F4;
+}
+
+.preco-produto-individual{
+  font-size: 18px;
+  margin: 0;
+  display: flex;
+  font-family: Inter, sans-serif;
+  color: #F4F4F4;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.botao-adicionar-carrinho, .botao-adicionar-carrinho-usado {
+  background-color: #0074E4;
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  height: 50px;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.botao-adicionar-carrinho-usado {
+  background-color: #202020;
+}
+
+.botao-adicionar-carrinho:hover  {
+  background-color: #298AE8;
+  transition: 0.5s;
+}
+
+.botao-adicionar-lista-desejo, .botao-adicionar-lista-desejo-usado {
+  background-color: #121212;
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  height: 40px;
+  margin-top: 20px;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 3px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.botao-adicionar-lista-desejo-usado {
+  background-color: #FFFFFF;
+  color: #121212;
+}
+
+.container-editora-individual {
+  display: flex;
+  justify-content: space-between;
+}
+
+.editora-individual, .editora-texto-individual {
+  color: #9C9C9C;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+}
+
+
+/* carrinho e lista de desejos */
+.container-carrinho {
+  margin: 0 10%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container-lista-desejo {
+  margin: 0 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.carrinho-texto, .lista-desejo-texto {
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin-left: 10%;
+  margin-top: 40px;
+  margin-bottom: 0;  
+}
+
+.produto-container-carrinho, .produto-container-lista-desejo {
+  display: flex;
+  background: #202020;
+  justify-content: space-between;
+  border-radius: 5px;
+  margin-top: 40px;
+}
+
+.container-jogos-carrinho, .container-jogos-lista-desejo {
+  width: 68%;
+  margin-right: 2%;
+}
+
+.titulo-jogo-carrinho, .titulo-jogo-lista-desejo {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.container-info-jogo-carrinho, .container-info-jogo-lista-desejo {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.container-info-carrinho-total, .container-info-lista-desejo-total {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.imagem-container-carrinho, .imagem-container-lista-desejo {
+  margin: 20px 20px 100px 20px;
+  padding: 0px;
+}
+
+.imagem-jogo-carrinho, .imagem-jogo-lista-desejo {
+  padding: 0px;
+  width: 130px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.5s;
+  display: flex;
+}
+
+.imagem-jogo-carrinho:hover, .imagem-jogo-lista-desejo:hover {
+  opacity: 80%;
+  transition: 0.5s;
+}
+
+.container-preco-carrinho, .container-preco-lista-desejo {
+  margin-right: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.preco-produto-carrinho, .preco-produto-lista-desejo {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  display: flex;
+  justify-content: flex-end;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.container-remover-lista-desejo, .container-remover-carrinho {
+  display: flex;
+  aligh-items: flex-end;
+}
+
+.lista-desejo-carrinho, .remover-carrinho, .carrinho-lista-desejo, .remover-lista-desejo, .continuar-compra {
+  color: #A0A0A0;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration-line: underline;
+  margin-bottom: 20px;
+  cursor: pointer;
+  align-items: flex-end;
+}
+
+.agradecimento-compra {
+  justify-content: center;
+  text-align: center;
+  margin-top: 10%;
+  margin-bottom: 0;
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+}
+
+.continuar-compra {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40%;
+  margin-top: 30px;
+  font-size: 16px;
+  color: #FFFFFF80;
+}
+
+.remover-carrinho, .remover-lista-desejo {
+  margin-left: 20px;  
+}
+
+.container-preco-final-carrinho {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.texto-resumo-jogos-carrinho, .texto-resumo-jogos-carrinho {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 28px;
+  margin: 0;
+  font-weight: 300;
+}
+
+.container-preco-total, .container-imposto-carrinho, .container-sub-total-carrinho {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.container-sub-total-carrinho {
+  border-top: 1px solid #2A2A2A;;
+}
+
+.texto-preco-carrinho, .texto-imposto-carrinho {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.preco-total-carrinho {
+  color: #F5F1EE;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.texto-imposto-carrinho {
+  margin-top: 0;
+}
+
+.imposto-carrinho {
+  color: #9A9A9A;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 0;
+}
+
+.texto-sub-total-carrinho {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sub-total-carrinho {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.botao-comprar-carrinho {
+  border-radius: 3px;
+  background: #0074E4;
+  transition: 0.5s;
+  border: none;
+  color: #FFFFFF;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  width: 100%;
+  height: 50px;
+  cursor: pointer;
+}
+
+.botao-comprar-carrinho:hover  {
+  background-color: #298AE8;
+  transition: 0.5s;
+}
+
+
+/* carrinho vazio */ 
+.container-carrinho-vazio, .container-lista-desejo-vazia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  margin: 100px 0 500px 0;
+}
+
+.imagem-carrinho-vazio, .imagem-lista-desejo-vazia {
+  width: 68px;
+}
+
+.texto-carrinho-vazio, .texto-lista-desejo-vazia {
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.link-carrinho-vazio, .link-lista-desejo-vazia {
+  color: #9A9A9A;
+  font-size: 16px;
+  font-family: Inter, sans-serif;;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+
+
+/* rodapé */
+.rodape-container {
+  height: auto;
+  width: auto;
+  margin-top: 40px;
+  background-color: #202020;
+  overflow-x: hidden;
+}
+
+.rodape-redes-sociais, .rodape-informacoes-final {
+  display: flex;
+  justify-content: space-between;
+}
+
+.redes-sociais, .ir-para-o-topo {
+  width: auto;
+  height: 40px;
+  margin: 10px 5% 0 ;
+  padding-top: 16px;
+  margin-right: 50px;
+  cursor: pointer;
+  transition: 0.5;
+}
+
+.rodape-container-recursos, .rodape-container-epic, .rodape-container-texto, .rodape-final {
+  display: flex;
+  flex-direction: row;
+  margin: 0 5%;
+  width: 47%;
+}
+
+.titulo-recursos, .titulo-epic {
+  color: #636363;
+  font-family: OpenSans, sans-serif;
+  margin-bottom: 10px;
+}
+
+.texto-rodape {
+  color: #E7e7e7;
+  font-family: OpenSans, sans-serif;
+  font-size: 13.5px;
+  letter-spacing: 0.05em;
+  line-height: 13px;
+  cursor: pointer;
+  transition: 0.5s
+}
+
+a {
+  text-decoration: none;
+  color: #E7e7e7;
+  transition: 0.5s;
+}
+
+.texto-rodape:hover, .rodape-final-texto:hover, a:hover{
+  color: #007AF2;
+  transition: 0.5s;
+}
+
+.rodape-informacoes1 {
+  margin-top: 30px;
+  margin-right: 30px;
+}
+
+.rodape-informacoes2, .rodape-informacoes3 {
+  margin-top: 66px;
+  margin-right: 30px;
+}
+
+.rodape-linha {
+  background-color: #333333;
+  height: 1px;
+  width: 90%;
+  margin: 30px 5%;
+}
+
+.rodape-texto-longo {
+  color: #CCCCCC;
+  font-family: OpenSans, sans-serif;
+  font-weight: 100;
+  font-size: 11.5px;
+  line-height: 20px;
+  letter-spacing: 0.05em
+}
+
+.rodape-final-texto {
+  color: #e7e7e7;
+  font-family: OpenSans, sans-serif;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0.05em;
+  margin-top: 80px;
+  margin-right: 30px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.rodape-logos-final {
+  margin-right: 50px;
+}
+
+.logos-rodape {
+  height: 36px;
+  margin-top: 60px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.produto-nao-encontrado {
+  font-size: 28px;
+  text-align: center;
+  color: #F5F5F5;
+  font-family: Inter, sans-serif;
+  margin-top: 10%;
+  font-weight: 500;
+}
+
+.sem-produtos-texto, #nome-usuario {
+  font-size: 16px;
+  text-align: center;
+  color: #FFFFFF80;
+  font-family: Inter, sans-serif;
+  margin-bottom: 30%;
+  font-weight: 500;
+}
+
+#nome-usuario {
+  margin: 0;
+  color: #FFF;
+}
+
+.logos-rodape:hover, .redes-sociais:hover, .ir-para-o-topo:hover {
+  filter: invert(41%) sepia(99%) saturate(1338%) hue-rotate(200deg) brightness(99%) contrast(95%);
+  transition: 0.5s;
+}
+
+
+/* responsivo tablet */ 
+@media screen and (max-width: 1023px) {
+  #nome-usuario, .container-botao-filtrar {
+    display: none;
+  }
+  
+  .botao-responsivo-filtrar-genero {
+    margin-left: 240px;
+    background-color: #202020;
+    border-radius: 5px;
+    width: fit-content;
+    flex-direction: column;
+    padding: 5px;
+    z-index: 1000;
+    position: absolute;
+  }
+  
+  .toggle-botao {
+    display: flex;
+    margin: 0;
+    width: fit-content;
+    margin-bottom: 10px;
+  }
+
+  .botao-filtrar-genero {
+    margin: 0;
+  }
+
+  .container-pesquisar-filtragem {
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%
+  }
+
+  .titulo-produto, .preco-produto {
+    font-size: 15px;
+  }
+  
+  .container-produto-cabecalho, .container-produtos-pesquisados, .container-carrinho {
+    margin: 0 5%;
+  }
+  
+  .carrossel-jogos {
+    width: 45%;
+    margin: 0 2.5%;
+  }
+  
+  .seta-descer-responsivo {
+    display: block;
+    height: 30px;
+    width: 30px;
+  }
+
+  .container-direita-individual {
+    margin-left: 5%;
+  }
+
+  .imposto-carrinho {
+    text-align: right;
+  }
+
+  .jogo-container-carrinho {
+    width: 60%;
+    height: fit-content;
+  }
+
+  .container-faixa-etaria-individual {
+    width: fit-content;
+  }
+
+  .imagem-faixa-etaria {
+    width: 30px;
+    height: 30px;
+    margin: 8px;
+  }
+
+  .faixa-etaria-individual {
+    margin: 0;
+    margin-right: 8px;
+    white-space: nowrap;
+  }
+
+  .container-jogos-lista-desejo {
+    width: 80%;
+  }
+
+  .carrinho-texto {
+    margin-left: 5%;
+  }
+
+  .container-produto-individual {
+    width: 95%;
+    margin: 0 2.5%;
+    margin-top: 2.5%;
+  }
+
+  .container-direita-individual {
+    margin-left: 2.5%;
+  }
+
+  .imagem-produto-individual {
+    width: 100%;
+  }
+
+  .titulo-produto-individual {
+    font-size: 40px;
+  }
+
+  .descricao-individual, .genero-individual  {
+    font-size: 14px;
+  }
+
+  .genero-texto-individual {
+    font-size: 16px;
+  }
+
+  .agradecimento-compra {
+    font-size: 28px;
+    margin-top: 15%;
+  }
+
+  .continuar-compra {
+    font-size: 16px;
+    color: #636363
+  }
+
+  .produto-nao-encontrado {
+    margin-top: 20%;
+  }
+
+  .sem-produtos-texto {
+    margin-bottom: 60% ;
+  }
+}
+
+
+/* responsivo celular */ 
+@media screen and (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+  
+ #nome-usuario, .cabecalho-buttons, .button-download, .container-botoes-passar, .rodape-container-epic, .imagem-produto-individual {
+    display: none;
+  }
+
+  .cabecalho-container, .container-botoes-filtragem, .imagem-container {
+    width: 100%;
+  }
+
+  .container-produto-cabecalho {
+    margin-left: 0;
+  }
+
+  .container-pesquisar-filtragem, .rodape-container-texto {
+    width: 90%;
+  }
+
+  .botao-responsivo-filtrar-genero {
+    margin-left: 55%;
+  }
+
+  .container-produto-cabecalho {
+    margin-left: 4%;
+  }
+
+  .pesquisar-container {
+    width: 58%;
+  }
+
+  .botao-filtrar-genero {
+    text-align: start;
+  }
+  
+  .carrossel-container {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .carrossel-jogos, .container-produtos-pesquisados {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .produto-container {
+    display: flex;
+    margin: 0 2.5% 50px 2.5%;
+    width: 95%;
+    justify-content: center;
+  }
+
+  .rodape-informacoes1 {
+    margin: 30px 30px 0 0;
+  }
+  
+  .rodape-logos-final {
+    margin: 5%;
+  }
+
+  .carrinho-texto, .lista-desejo-texto, .titulo-produto-individual, .agradecimento-compra {
+    font-size: 25px;
+    text-align: center;
+    margin: 10% 0;
+  }
+
+  .texto-carrinho-vazio, .texto-lista-desejo-vazia {
+    font-size: 15px;
+    text-align: center;
+    margin: 20% 0 5% 0;
+    width: 95%;
+  }
+
+  .link-carrinho-vazio, .link-lista-desejo-vazia, .continuar-compra {
+    font-size: 12px;
+    text-align: center;
+    margin: 0;
+  }
+
+  .container-jogos-lista-desejo, .container-jogos-carrinho {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .container-info-lista-desejo-total, .container-info-carrinho-total {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: start;
+  }
+
+  .imagem-container-lista-desejo, .imagem-container-carrinho {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+  }
+
+  .produto-container-lista-desejo, .produto-container-carrinho {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .container-lista-desejo {
+    flex-direction: column;
+    margin: 0 3%;
+  }
+
+  .titulo-jogo-lista-desejo, .titulo-jogo-carrinho {
+    font-size: 13px;
+  }
+
+  .faixa-etaria-individual, .carrinho-lista-desejo, .remover-lista-desejo, .lista-desejo-carrinho, .remover-carrinho {
+    font-size: 12px;
+  }
+  
+  .imagem-faixa-etaria {
+    width: 25px;
+    height: auto;
+    margin: 10% 5%;
+  }
+
+  .container-faixa-etaria-individual {
+    width: 80px;
+  }
+
+  .preco-produto-lista-desejo, .preco-produto-carrinho {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 12%;
+    font-size: 14px;
+  }
+
+  .container-remover-carrinho, .container-remover-lista-desejo {
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 12%;
+  }
+
+  .tipo-produto-lista-desejo, .tipo-produto-carrinho {
+    font-size: 11px;
+  }
+
+  .container-carrinho {
+    flex-direction: column;
+    margin: 0 3%;
+    justify-content: center;
+  }
+
+  .container-jogos-carrinho {
+    width: 100%;
+  }
+
+  .container-preco-final-carrinho {
+    display: flex;
+    justify-content: center;
+    width: 95%;
+    margin: 20% 3%;
+  }
+  
+  .container-produto-individual, .container-esquerda-individual, .container-direita-individual {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+  }
+
+  .container-produto-individual {
+    margin: 0 3%;
+    width: 94%;
+  }
+
+  .descricao-individual, .editora-individual, .editora-texto-individual, .genero-individual, .genero-texto-individual{
+    font-size: 12px;
+  }
+
+  .container-direita-individual {
+    margin: 0;
+  }
+
+  .container-genero-individual {
+    margin-bottom: 5%;
+  }
+
+  .preco-produto-individual {
+    font-size: 16px;
+  }
+
+  .produto-nao-encontrado, .agradecimento-compra {
+    font-size: 20px;
+    margin-top: 40%;
+  }
+
+  .sem-produtos-texto, .continuar-compra {
+    font-size: 14px;
+    margin-bottom: 95%;
+  }
+}
